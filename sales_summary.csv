@@ -1,0 +1,9 @@
+product,total_qty,revenue,revenue_share_pct,avg_unit_price
+Laptop,6,5100.0,38.07,850.0
+Monitor,7,2100.0,15.68,300.0
+Headphones,13,1560.0,11.65,120.0
+Keyboard,17,1105.0,8.25,65.0
+Docking Station,5,1100.0,8.21,220.0
+Mouse,35,875.0,6.53,25.0
+USB Hub,23,805.0,6.01,35.0
+Webcam,10,750.0,5.6,75.0
